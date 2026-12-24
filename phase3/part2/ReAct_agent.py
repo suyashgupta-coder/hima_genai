@@ -40,4 +40,4 @@ result = agent.invoke({
 
 
 # 5. Print Answer
-print(result["messages"][-1].content)
+print(result["messages"][-1].text)
